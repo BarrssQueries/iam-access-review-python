@@ -112,29 +112,19 @@ Tom, Accounts Payable Clerk, can both create a supplier and approve payment. One
 
 **Remediation:** remove one of the two permissions so creation and approval sit with different people. Priya Nair already holds create-supplier and Oliver Grant holds approve-payment, so the process still works with Tom holding only one. **Verification:** re-run the review and confirm no account holds both permissions.
 
-Framework Mapping
+## Framework Mapping
+
 I mapped the six checks to CIS Controls v8 account and access-management safeguards to show which control each finding tests. The segregation-of-duties finding also maps to NIST Cybersecurity Framework 2.0 PR.AA-05, which covers least privilege and separation of duties.
-Access-review check
-Framework reference
-Control gap shown by the finding
-Former employee with an active account
-CIS 6.2: Establish an Access Revoking Process
-The leaver process did not disable access when employment ended.
-Active accounts without MFA
-CIS 6.3: Require MFA for Externally-Exposed Applications
-Cloud application access relied on passwords without a second authentication factor.
-Dormant accounts
-CIS 5.3: Disable Dormant Accounts
-Accounts remained active after extended inactivity. CIS uses 45 days where supported, while this review used a documented 90-day threshold.
-Excessive privileged role
-CIS 5.4: Restrict Administrator Privileges to Dedicated Administrator Accounts; CIS 6.8: Define and Maintain Role-Based Access Control
-A standard user held tenant-wide administrator access beyond the needs of the role.
-Cross-department group access
-CIS 6.1: Establish an Access Granting Process; CIS 6.8: Define and Maintain Role-Based Access Control
-Group membership did not match the user's department or documented business need.
-Segregation-of-duties conflict
-CIS 6.8: Define and Maintain Role-Based Access Control; NIST CSF 2.0 PR.AA-05
-One user could complete two sensitive payment steps that should be separated.
+
+| Access-review check | Framework reference | Control gap |
+| --- | --- | --- |
+| Former employee with an active account | CIS 6.2: Establish an Access Revoking Process | The leaver process did not disable access when employment ended. |
+| Active accounts without MFA | CIS 6.3: Require MFA for Externally-Exposed Applications | Cloud application access relied on passwords without a second authentication factor. |
+| Dormant accounts | CIS 5.3: Disable Dormant Accounts | Accounts remained active after extended inactivity. CIS uses 45 days where supported, while this review used a documented 90-day threshold. |
+| Excessive privileged role | CIS 5.4: Restrict Administrator Privileges to Dedicated Administrator Accounts; CIS 6.8: Define and Maintain Role-Based Access Control | A standard user held tenant-wide administrator access beyond the needs of the role. |
+| Cross-department group access | CIS 6.1: Establish an Access Granting Process; CIS 6.8: Define and Maintain Role-Based Access Control | Group membership did not match the user's department or documented business need. |
+| Segregation-of-duties conflict | CIS 6.8: Define and Maintain Role-Based Access Control; NIST CSF 2.0 PR.AA-05 | One user could complete two sensitive payment steps that should be separated. |
+
 This mapping turns the script output into a small access-control gap analysis: each finding identifies the failed safeguard, the business risk, the recommended remediation and the verification step in the findings above.
 
 ## Key Learnings
