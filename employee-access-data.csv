@@ -1,0 +1,19 @@
+employee_id,name,department,job_title,employment_status,account_status,last_login_date,mfa_enabled,groups,permissions,privileged_role,manager
+QV-001,Maya Osei,IT,IT Support Analyst,active,active,2026-12-10,yes,IT Support,helpdesk-tickets;password-reset,none,Daniel Kerr
+QV-002,Daniel Kerr,IT,Systems Administrator,active,active,2026-12-11,yes,IT Support,helpdesk-tickets;user-administration,User Administrator,Felix Wagner
+QV-003,Priya Nair,Finance,Finance Officer,active,active,2026-12-10,yes,Finance,view-ledger;create-supplier,none,Oliver Grant
+QV-004,Tom Alvarez,Finance,Accounts Payable Clerk,active,active,2026-12-09,no,Finance,view-ledger;create-supplier;approve-payment,none,Oliver Grant
+QV-005,Grace Liu,Human Resources,HR Coordinator,active,active,2026-12-10,yes,HR,view-employee-records,none,Zara Ahmed
+QV-006,Noah Bennett,Operations,Operations Coordinator,active,active,2026-12-11,yes,Operations,view-operations-reports,none,Ruby Clarke
+QV-008,Ethan Wright,Operations,Project Coordinator,active,active,2026-12-08,yes,Operations,view-operations-reports,none,Ruby Clarke
+QV-009,Amara Diallo,Consulting,Business Analyst,active,active,2026-12-10,no,Consulting,view-client-reports,none,Hana Kim
+QV-010,Lucas Meyer,Consulting,Consultant,active,active,2026-12-09,yes,Consulting;Finance,view-client-reports;view-ledger,none,Hana Kim
+QV-011,Hana Kim,Consulting,Senior Consultant,active,active,2026-12-11,yes,Consulting,view-client-reports;approve-client-reports,none,Hana Kim
+QV-012,Oliver Grant,Finance,Finance Manager,active,active,2026-12-10,yes,Finance,view-ledger;approve-payment,none,Oliver Grant
+QV-013,Zara Ahmed,Human Resources,HR Manager,active,active,2026-12-10,yes,HR,view-employee-records;approve-employee-changes,none,Zara Ahmed
+QV-014,Felix Wagner,IT,Network Technician,active,active,2026-12-11,yes,IT Support,network-monitoring,Global Administrator,Daniel Kerr
+QV-015,Ruby Clarke,Operations,Office Manager,active,active,2026-08-20,yes,Operations,view-operations-reports;office-supplies-orders,none,Ruby Clarke
+QV-016,Samir Patel,Consulting,Consultant,former,active,2026-10-02,no,Consulting,view-client-reports,none,Hana Kim
+QV-017,Elena Petrova,Finance,Payroll Officer,active,active,2026-12-09,yes,Finance,view-ledger;payroll-processing,none,Oliver Grant
+QV-018,Jack Donovan,Operations,Logistics Coordinator,active,active,2026-12-08,no,Operations,view-operations-reports;shipment-tracking,none,Ruby Clarke
+QV-019,Nina Brooks,Human Resources,Recruiter,active,active,2026-09-01,yes,HR,view-candidate-records,none,Zara Ahmed
