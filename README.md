@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-This project is an identity and access management (IAM) access review for Qorvane Consulting, a fictional professional services firm invented for this project. I wrote a Python script that reads a snapshot of employee access data and flags six common identity risks automatically.
+This project is an identity and access management (IAM) access review for Qorvane Consulting, a model professional services firm created for this project. I wrote a Python script that reads a snapshot of employee access data and flags six common identity risks automatically.
 
 It is the companion to my Microsoft Entra ID tenant lab. That project covers preventing weak access through provisioning and Conditional Access. This one covers detecting weak access that already exists, which is what a periodic access review is for.
 
